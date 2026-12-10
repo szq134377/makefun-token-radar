@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Token Launch Radar</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:960px;margin:0 auto;padding:16px}
+table{border-collapse:collapse;width:100%}th,td{border:1px solid #ccc;padding:6px 8px;text-align:left}
+th{cursor:pointer;background:#f0f0f0}tr:hover{background:#fafafa}
+#detail{border:1px solid #999;padding:12px;margin-top:16px;display:none}
+input,select{padding:6px;margin:4px}
+</style>
+</head>
+<body>
+<h1>Token Launch Radar</h1>
+<p id="meta"></p>
+<label>Filter: <input id="q" placeholder="name / category"></label>
+<label>Category: <select id="cat"><option value="">All</option></select></label>
+<table><thead><tr><th>#</th><th>Protocol</th><th>Category</th><th>TVL</th><th>Implied value</th><th>Chains</th></tr></thead>
+<tbody id="rows"></tbody></table>
+<div id="detail"></div>
+<script src="app.js"></script>
+</body>
+</html>
